@@ -1,7 +1,5 @@
 {
-  "extras": [
-    "lazyvim.plugins.extras.lang.zig"
-  ],
+  "extras": [],
   "install_version": 8,
   "news": {
     "NEWS.md": "11866"
