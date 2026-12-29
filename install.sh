@@ -404,7 +404,7 @@ extras() {
   done
   trust_caddy_ca
   log "making screenshot folder"
-  mkdir -P "$HOME/photos/screenshots/"
+  mkdir -p "$HOME/photos/screenshots/"
 }
 
 post_install_checklist() {
