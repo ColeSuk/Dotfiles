@@ -181,6 +181,8 @@ enable_services() {
     log "enabling $s"
     sudo systemctl enable "$s"
   done
+  log "enabling ssh-agent.socket (user)"
+  systemctl --user enable --now ssh-agent.socket
 }
 
 setup_user() {

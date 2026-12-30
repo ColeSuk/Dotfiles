@@ -54,6 +54,7 @@ php
 pipewire
 pipewire-alsa
 pipewire-pulse
+playerctl
 qt5-wayland
 qt6-wayland
 ripgrep
