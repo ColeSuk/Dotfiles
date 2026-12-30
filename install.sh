@@ -244,6 +244,7 @@ link_dotfiles() {
     "rofi|$HOME/.config/rofi"
     "tmux|$HOME/.config/tmux"
     "waybar|$HOME/.config/waybar"
+    "wallpapers/darkMode.png|$HOME/photos/wallpapers/darkMode.png"
   )
   local entry rel dest
   for entry in "${links[@]}"; do
